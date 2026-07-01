@@ -1,0 +1,10 @@
+c:\users\amir\documents\visual studio 2012\Projects\amireskandari5\amireskandari5\bin\Debug\amireskandari5.exe.config
+c:\users\amir\documents\visual studio 2012\Projects\amireskandari5\amireskandari5\bin\Debug\myshop.mdb
+c:\users\amir\documents\visual studio 2012\Projects\amireskandari5\amireskandari5\bin\Debug\amireskandari5.exe
+c:\users\amir\documents\visual studio 2012\Projects\amireskandari5\amireskandari5\bin\Debug\amireskandari5.pdb
+c:\users\amir\documents\visual studio 2012\Projects\amireskandari5\amireskandari5\obj\Debug\amireskandari5.Form1.resources
+c:\users\amir\documents\visual studio 2012\Projects\amireskandari5\amireskandari5\obj\Debug\amireskandari5.Properties.Resources.resources
+c:\users\amir\documents\visual studio 2012\Projects\amireskandari5\amireskandari5\obj\Debug\amireskandari5.csproj.GenerateResource.Cache
+c:\users\amir\documents\visual studio 2012\Projects\amireskandari5\amireskandari5\obj\Debug\amireskandari5.exe
+c:\users\amir\documents\visual studio 2012\Projects\amireskandari5\amireskandari5\obj\Debug\amireskandari5.pdb
+C:\Users\amir\documents\visual studio 2012\Projects\amireskandari5\amireskandari5\obj\Debug\amireskandari5.csprojResolveAssemblyReference.cache
